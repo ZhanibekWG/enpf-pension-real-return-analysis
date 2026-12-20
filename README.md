@@ -84,8 +84,8 @@ enpf-pension-real-return-analysis/
 ├── data/
 │   └── ENPF_quarterly_2016_2026.csv   # Cleaned 43-quarter dataset (2016 Q1 – 2026 Q3)
 ├── src/
-│   ├── Python code.py       # Full Python pipeline (ADF, VIF, OLS-HAC, B-Spline, Monte Carlo, plots)
-│   └── R studio.R        # Equivalent R script (sandwich, lmtest, splines, car, tseries)
+│   ├── python_code.py       # Full Python pipeline (ADF, VIF, OLS-HAC, B-Spline, Monte Carlo, plots)
+│   └── r_code.R        # Equivalent R script (sandwich, lmtest, splines, car, tseries)
 └── figures/                           # High-resolution (300 DPI) output charts
     ├── 01_nominal_vs_real_returns.png
     ├── 02_cumulative_returns.png
@@ -100,13 +100,13 @@ enpf-pension-real-return-analysis/
 ### Python
 ```bash
 pip install -r requirements.txt
-python "src/Python code.py"
+python "src/python_code.py"
 ```
 
 ### R
 ```r
 install.packages(c("dplyr", "ggplot2", "splines", "sandwich", "lmtest", "car", "tseries"))
-source("src/R studio.R")
+source("src/r_code.R")
 ```
 
 ---
