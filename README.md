@@ -46,8 +46,20 @@ An empirical econometric and stochastic modeling study evaluating how inflation,
 ![Cubic B-Spline vs OLS](figures/03_bspline_vs_ols.png)
 
 ### 4. 3-Year Monte Carlo Stochastic Forecast (10,000 Scenarios)
-![Monte Carlo Fan Chart](figures/04_monte_carlo_fan_chart.png)
 
+![Monte Carlo Fan Chart](figures/04_monte_carlo_fan_chart.png)
+<details>
+<summary><b>Additional R Visualizations (R_fig1 – R_fig7, original Kazakh labels)</b></summary>
+
+![Time Series Dynamics](figures/R_fig1_time_series_dynamics.png)
+![Scatter Relationships](figures/R_fig2_scatter_relationships.png)
+![OLS Diagnostics](figures/R_fig3_ols_diagnostics.png)
+![Spline vs Linear](figures/R_fig4_spline_vs_linear.png)
+![Monte Carlo Simulation](figures/R_fig5_monte_carlo.png)
+![Regional CPI](figures/R_fig6_regional_cpi.png)
+![Cumulative Return](figures/R_fig7_cumulative_return.png)
+
+</details>
 ---
 
 ## Data Sources & ETL Pipeline
@@ -88,7 +100,7 @@ enpf-pension-real-return-analysis/
 ### Python
 ```bash
 pip install -r requirements.txt
-python src/Python code.py
+python "src/Python code.py"
 ```
 
 ### R
